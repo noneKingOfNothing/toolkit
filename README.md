@@ -60,17 +60,20 @@ This repository houses my toolkit in an organized list, so I can easily reimage 
 
 # Productivity, Media & AI Workflows
 - Obsidian
-    Purpose: Local personal knowledge management, research, and note-taking platform.
+ 	Purpose: Local personal knowledge management, research, and note-taking platform.
     Backup: Backed up via your jack-notebook repository and synced via Syncthing.
     Installation: Installed via COSMIC Store.
 
 - Whisper-engine
+
     Purpose: Local audio transcription, note-taking, and organization engine for projects and tasks.
 
 - Pandoc
+
     Purpose: Universal document converter, used here to convert website HTML into clean, parsable Markdown for AI operations.
 
 - Audacity
+
     Purpose: Audio editor used to capture local voice recordings for subsequent transcription and educational content creation.
     Installation: Available via the COSMIC Store or via apt.
 
