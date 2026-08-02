@@ -64,6 +64,9 @@ This repository houses my toolkit in an organized list, so I can easily reimage 
     Backup: Backed up via your jack-notebook repository and synced via Syncthing.
     Installation: Installed via COSMIC Store.
 
+- Vim
+	Old School text editor that can be modified for blazing fast navigation and text manipulation, coding, and more
+
 - Whisper-engine
 
     Purpose: Local audio transcription, note-taking, and organization engine for projects and tasks.
